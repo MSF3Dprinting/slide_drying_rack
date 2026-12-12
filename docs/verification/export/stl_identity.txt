@@ -1,0 +1,3 @@
+SAME  slide_drying_rack_2x5_v1.0.stl  identical (8176 triangles)
+SAME  slide_drying_rack_coupon_v1.0.stl  identical (3604 triangles)
+RESULT: all identical — earlier checks carry over

@@ -1,0 +1,12 @@
+ECHO: "RACK: 10 slides, 174 x 88.4 x 17 mm; groove 150 mm long; slides stand 83.3 mm tall; 12 drain windows per groove"
+ECHO: "HARDWARE: none"
+Geometries in cache: 35
+Geometry cache size in bytes: 467736
+CGAL Polyhedrons in cache: 7
+CGAL cache size in bytes: 0
+Total rendering time: 0:00:00.208
+   Top level object is a 3D object (manifold):
+   Genus:      48
+   Vertices:     3994
+   Facets:       8176
+[openscad_manifold] wrote /home/claude/slide_drying_rack/stl/slide_drying_rack_2x5_v1.0.stl in 0.7 s (Manifold)

@@ -1,0 +1,141 @@
+[
+  {
+    "file": "stl/slide_drying_rack_coupon_v1.0.stl",
+    "fail": [],
+    "warn": [
+      "section at Z = 2.8: 4 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 5.3: 4 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 7.8: 4 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 10.3: 16 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 12.8: 8 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 15.3: 8 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 16.7: 8 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece"
+    ],
+    "zero_area_faces": 0,
+    "triangles": 3604,
+    "size": [
+      127.0,
+      22.4,
+      17.0
+    ],
+    "min_z": 0.0,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 20168.08,
+    "bodies": 1,
+    "voids": 0,
+    "file_mb": 0.18,
+    "bed_contact_area": 2708.3,
+    "footprint_area": 2830.7,
+    "bed_contact_pct": 95.7,
+    "bed_contact_min_width": 21.6,
+    "worst_overhang_deg": 45.0,
+    "worst_overhang_at": [
+      -63.2,
+      -2.4,
+      0.1
+    ],
+    "overhang_facets_over_limit": 0,
+    "overhang_area_over_limit": 0.0,
+    "ledges": [],
+    "bridges": [],
+    "islands": [],
+    "sections": [
+      {
+        "z": 0.3,
+        "pieces": 1,
+        "area": 2789.75,
+        "min_wall": null,
+        "min_wall_at": null,
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 2.8,
+        "pieces": 4,
+        "area": 1273.01,
+        "min_wall": 13.93,
+        "min_wall_at": [
+          -6.76,
+          6.96
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 5.3,
+        "pieces": 4,
+        "area": 1069.24,
+        "min_wall": 12.4,
+        "min_wall_at": [
+          52.16,
+          6.2
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 7.8,
+        "pieces": 4,
+        "area": 1054.97,
+        "min_wall": 11.77,
+        "min_wall_at": [
+          47.42,
+          5.89
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 10.3,
+        "pieces": 16,
+        "area": 726.98,
+        "min_wall": 4.21,
+        "min_wall_at": [
+          35.94,
+          -1.92
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 12.8,
+        "pieces": 8,
+        "area": 868.36,
+        "min_wall": 4.71,
+        "min_wall_at": [
+          35.86,
+          -1.39
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 15.3,
+        "pieces": 8,
+        "area": 868.36,
+        "min_wall": 4.27,
+        "min_wall_at": [
+          35.86,
+          1.84
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 16.7,
+        "pieces": 8,
+        "area": 670.46,
+        "min_wall": 3.06,
+        "min_wall_at": [
+          35.89,
+          2.53
+        ],
+        "wall_ok": true,
+        "classified": []
+      }
+    ],
+    "classified": [],
+    "ok": true
+  }
+]

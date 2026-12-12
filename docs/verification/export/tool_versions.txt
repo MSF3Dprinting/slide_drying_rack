@@ -1,0 +1,5 @@
+Tool versions used for v1.0 (2026-12-12)
+openscad-fast (exports): OpenSCAD version 2025.07.18
+openscad native (PNG views, language check): OpenSCAD version 2021.01
+PrusaSlicer (slicer dry runs): PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)
+Slicer profile: Original Prusa MK4 Input Shaper 0.4 nozzle / 0.20mm SPEED @MK4IS 0.4 / Prusament PETG @PG (PrusaSlicer 2.7 has no MK4S profile; slicer_dry_run.py estimates the MK4S with it)

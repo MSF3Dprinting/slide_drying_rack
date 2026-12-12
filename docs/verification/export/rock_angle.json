@@ -1,0 +1,20 @@
+{
+ "0.9 mm slide": {
+  "stops_at_lean_deg": 0.24,
+  "rocks_forward_deg": 11.8,
+  "front_lip_height_above_slide_bottom_mm": 7.2,
+  "vertical_lift_before_front_edge_touches_front_wall_mm": 7.2
+ },
+ "1.0 mm slide": {
+  "stops_at_lean_deg": 1.04,
+  "rocks_forward_deg": 11.0,
+  "front_lip_height_above_slide_bottom_mm": 7.2,
+  "vertical_lift_before_front_edge_touches_front_wall_mm": 6.7
+ },
+ "1.2 mm slide": {
+  "stops_at_lean_deg": 2.64,
+  "rocks_forward_deg": 9.4,
+  "front_lip_height_above_slide_bottom_mm": 7.2,
+  "vertical_lift_before_front_edge_touches_front_wall_mm": 5.8
+ }
+}

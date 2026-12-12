@@ -1,0 +1,4 @@
+written slide_drying_rack_customizer.scad (828 lines)
+PASS identical geometry — volume 116447.7 vs 116447.7 mm3, size [174.   88.4  17. ] vs [174.   88.4  17. ], triangles 8176 vs 8176  (openscad-fast)
+PASS  slide_drying_rack.scad (working file, 22 parameters)
+PASS  slide_drying_rack_customizer.scad (Customizer file, 22 parameters)

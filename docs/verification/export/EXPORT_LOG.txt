@@ -1,0 +1,10 @@
+=== export 2026-12-12T08:29:36Z  slide_drying_rack v1.0
+exporter: OpenSCAD version 2025.07.18  (/home/claude/slide_drying_rack/tools/openscad-fast)
+      second overhang pass (--min-area 0.02): PASS
+      slicer: slide_drying_rack_2x5_v1.0.stl: 84.13 g, 3h 1m 38s  (Original Prusa MK4 Input Shaper 0.4 nozzle / 0.20mm SPEED @MK4IS 0.4 / Prusament PETG @PG; 0.2 mm layers, 2 perimeters, 15% infill)
+ok    2x5  slide_drying_rack_2x5_v1.0.stl  []
+coupon  slide_drying_rack_coupon_v1.0.stl  [defaults]
+      second overhang pass (--min-area 0.02): PASS
+      slicer: slide_drying_rack_coupon_v1.0.stl: 14.90 g, 40m 49s  (Original Prusa MK4 Input Shaper 0.4 nozzle / 0.20mm SPEED @MK4IS 0.4 / Prusament PETG @PG; 0.2 mm layers, 2 perimeters, 15% infill)
+customizer  slide_drying_rack_customizer.scad  header, widgets and geometry checked
+=== done, exit 0  (exporter: /home/claude/slide_drying_rack/tools/openscad-fast)

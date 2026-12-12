@@ -1,0 +1,23 @@
+=== stl/slide_drying_rack_coupon_v1.0.stl
+  triangles 3604   size X/Y/Z [127.0, 22.4, 17.0] mm   min Z 0.0
+  watertight True   winding True   bodies 1   voids 0   volume 20168.08 mm³   zero-area faces 0
+  bed contact 2708.3 mm² = 95.7 % of the convex footprint 2830.7 mm²
+  worst sloped overhang 45.0° from vertical at [-63.2, -2.4, 0.1]   facets over limit 0 (0.0 mm²)
+  horizontal downward faces above the bed: none
+  islands (material starting in mid-air): none
+  section Z 0.3: 1 piece(s), area 2789.75 mm², min wall None mm at None
+  section Z 2.8: 4 piece(s), area 1273.01 mm², min wall 13.93 mm at (-6.76, 6.96)
+  section Z 5.3: 4 piece(s), area 1069.24 mm², min wall 12.4 mm at (52.16, 6.2)
+  section Z 7.8: 4 piece(s), area 1054.97 mm², min wall 11.77 mm at (47.42, 5.89)
+  section Z 10.3: 16 piece(s), area 726.98 mm², min wall 4.21 mm at (35.94, -1.92)
+  section Z 12.8: 8 piece(s), area 868.36 mm², min wall 4.71 mm at (35.86, -1.39)
+  section Z 15.3: 8 piece(s), area 868.36 mm², min wall 4.27 mm at (35.86, 1.84)
+  section Z 16.7: 8 piece(s), area 670.46 mm², min wall 3.06 mm at (35.89, 2.53)
+  WARN: section at Z = 2.8: 4 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece
+  WARN: section at Z = 5.3: 4 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece
+  WARN: section at Z = 7.8: 4 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece
+  WARN: section at Z = 10.3: 16 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece
+  WARN: section at Z = 12.8: 8 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece
+  WARN: section at Z = 15.3: 8 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece
+  WARN: section at Z = 16.7: 8 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece
+  RESULT: PASS

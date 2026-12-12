@@ -1,0 +1,20 @@
+{
+ "arm_mm": 74.3,
+ "rail_root_length_mm": 15.2,
+ "t_front_mm": 4.15,
+ "t_back_mm": 5.85,
+ "Z_front_mm3": 34.7,
+ "Z_back_mm3": 57.2,
+ "glass_break_push_N_1.0": 2.91,
+ "rail_front_stress_at_glass_break_MPa_1.0": 6.2,
+ "rail_back_stress_at_glass_break_MPa_1.0": 3.8,
+ "glass_break_push_N_1.2": 4.2,
+ "rail_front_stress_at_glass_break_MPa_1.2": 9.0,
+ "rail_back_stress_at_glass_break_MPa_1.2": 5.5,
+ "push +Y (backward): tip force 0.71 N -> rail stress MPa": 0.92,
+ "push +Y (backward): margin on the layer bond": 21.7,
+ "push -Y (forward): tip force 0.67 N -> rail stress MPa": 1.43,
+ "push -Y (forward): margin on the layer bond": 13.9,
+ "rail_front_fails_at_push_N": 9.3,
+ "lean_force_on_back_rail_N": 0.057
+}

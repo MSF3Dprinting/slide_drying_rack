@@ -1,0 +1,22 @@
+{
+ "stl": "stl/slide_drying_rack_2x5_v1.0.stl",
+ "printer": "Original Prusa MK4 Input Shaper 0.4 nozzle",
+ "print": "0.20mm SPEED @MK4IS 0.4",
+ "filament": "Prusament PETG @PG",
+ "settings": {
+  "binary_gcode": "0",
+  "brim_width": "0",
+  "fill_density": "15%",
+  "layer_height": "0.2",
+  "perimeters": "2",
+  "support_material": "0"
+ },
+ "sliced": true,
+ "warnings": [],
+ "grams": "84.13",
+ "mm": "27540.29",
+ "cm3": "66.24",
+ "time": "3h 1m 39s",
+ "minutes": 181.7,
+ "layer_view": "/home/claude/slide_drying_rack/docs/verification/export/slide_drying_rack_2x5_v1.0_gcode_layer_z12.4.png"
+}
